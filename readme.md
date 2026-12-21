@@ -8,15 +8,15 @@ You need Python 3.10 or newer. From the project folder:
  
 ```bash
 # 1. Create and activate a virtual environment
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate          # macOS / Linux
 # .venv\Scripts\activate           # Windows
  
 # 2. Install the libraries
-pip install -r requirements.txt
+python3 -m pip install -r requirements.txt  
  
 # 3. Run the whole project
-python scripts/main.py
+python3 scripts/main.py
 ```
 
 ## Project structure
