@@ -1,4 +1,4 @@
-# Palmer Penguins project
+# Palmer Penguins project 🐧
 
 In this project, I analysed body measurements of 344 penguins from three species in Antarctica.
 
