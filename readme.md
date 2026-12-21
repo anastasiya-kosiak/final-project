@@ -158,12 +158,12 @@ almost the same average mass.
 | Chinstrap | 0.65 |
 | Gentoo | 0.64 |
  
-**Answer:** this result surprised me the most. If I take all penguins together,
-the correlation is **negative** (-0.24): longer bills seem to be *less* deep.
-But inside each species the correlation is **positive** (0.39 to 0.65). This
+**Answer:** If I take all penguins together, the correlation is negative (-0.24): 
+longer bills seem to be less deep.
+But inside each species the correlation is positive (0.39 to 0.65). This
 happens because Gentoo penguins have long but flat bills, while Adelie penguins
 have short but deep bills. Mixing the species creates a false trend. This is
-called **Simpson's paradox**. The lesson: always check whether a hidden group
+called Simpson's paradox. The lesson: always check whether a hidden group
 (here, species) changes the result.
  
 ## Conclusions
